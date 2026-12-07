@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HWKQJCLPP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-9HWKQJCLPP');
-</script>
+<!--
+  Moved from the 121 subdomain to negotiationwhisperer.co/121 in December
+  2026. The old address redirects here (Cloudflare Redirect Rule), keeping
+  the path, so old social-card image links still resolve.
+  Analytics now loads only after cookie consent, via /assets/analytics.js
+  (it used to load GA on page load).
+-->
+<script src="/assets/analytics.js" defer></script>
 <title>121 Negotiation Support — Lucy Watson</title>
 
 <!-- Primary meta -->
@@ -19,10 +19,10 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://121.negotiationwhisperer.co/">
+<meta property="og:url" content="https://www.negotiationwhisperer.co/121/">
 <meta property="og:title" content="121 Negotiation Support — Lucy Watson">
 <meta property="og:description" content="Expert one-to-one support for high-stakes negotiations. Rapid strategy when you need it now, or a considered plan for what's coming.">
-<meta property="og:image" content="https://121.negotiationwhisperer.co/thumbnail-2026-11.jpg">
+<meta property="og:image" content="https://www.negotiationwhisperer.co/121/thumbnail-2026-11.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Negotiate Like a Woman">
@@ -32,10 +32,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="121 Negotiation Support — Lucy Watson">
 <meta name="twitter:description" content="Expert one-to-one support for high-stakes negotiations. Rapid strategy when you need it now, or a considered plan for what's coming.">
-<meta name="twitter:image" content="https://121.negotiationwhisperer.co/thumbnail-2026-11.jpg">
+<meta name="twitter:image" content="https://www.negotiationwhisperer.co/121/thumbnail-2026-11.jpg">
 
 <!-- Canonical -->
-<link rel="canonical" href="https://121.negotiationwhisperer.co/">
+<link rel="canonical" href="https://www.negotiationwhisperer.co/121/">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -825,11 +825,13 @@
   <div>
     <a href="https://lucywatsonwrites.substack.com" target="_blank">The Negotiation Gap</a>
     &nbsp;·&nbsp;
-    <a href="/cdn-cgi/l/email-protection#d8abada8a8b7aaac98b6bdbfb7acb1b9acb1b7b6afb0b1aba8bdaabdaaf6bbb7">Email</a>
+    <a href="mailto:support@negotiationwhisperer.co">Email</a>
     &nbsp;·&nbsp;
     <a href="https://www.negotiatelikeawoman.co/terms/" target="_blank">Terms &amp; Conditions</a>
     &nbsp;·&nbsp;
     <a href="https://www.negotiationwhisperer.co/privacy_policy" target="_blank">Privacy</a>
+    &nbsp;·&nbsp;
+    <a href="#" onclick="cookiePrefs();return false">Cookie settings</a>
   </div>
 </footer>
 
