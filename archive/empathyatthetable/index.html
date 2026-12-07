@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9HWKQJCLPP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9HWKQJCLPP');
+</script>
+
+<title>Heard Me on Empathy at the Table? — Lucy Watson</title>
+
+<!-- Primary meta -->
+<meta name="description" content="For women who are done being underpriced. Join The Negotiation Gap on Substack — in-depth negotiation insights built for the reality women face.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://empathyatthetable.negotiationwhisperer.co/">
+<meta property="og:title" content="Heard Me on Empathy at the Table? — Lucy Watson">
+<meta property="og:description" content="For women who are done being underpriced. Join The Negotiation Gap on Substack.">
+<meta property="og:image" content="https://empathyatthetable.negotiationwhisperer.co/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Negotiate Like a Woman">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Heard Me on Empathy at the Table? — Lucy Watson">
+<meta name="twitter:description" content="For women who are done being underpriced. Join The Negotiation Gap on Substack.">
+<meta name="twitter:image" content="https://empathyatthetable.negotiationwhisperer.co/thumbnail.png">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://empathyatthetable.negotiationwhisperer.co/">
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --warm-white: #faf7f2;
+    --accent: #8b1a1a;
+    --accent-light: #c4392a;
+    --mid: #5c5450;
+    --rule: #d4cdc4;
+    --gold: #b8960c;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--warm-white);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* GRAIN OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0.4;
+  }
+
+  /* HEADER */
+  header {
+    padding: 3rem 2rem 2rem;
+    max-width: 860px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .wordmark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .wordmark span { color: var(--accent); }
+
+  nav a {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mid);
+    text-decoration: none;
+    margin-left: 2rem;
+    transition: color 0.2s;
+  }
+
+  nav a:hover { color: var(--accent); }
+
+  /* HERO */
+  .hero {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 5rem 2rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 4rem;
+    align-items: center;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+
+  .hero-photo {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+    font-weight: 300;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 2rem;
+    max-width: 720px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .hero-name {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    color: var(--mid);
+    max-width: 540px;
+    line-height: 1.75;
+    font-weight: 300;
+    margin-bottom: 2.5rem;
+  }
+
+  /* BUTTONS */
+  .btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: var(--ink);
+    color: var(--warm-white);
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 400;
+    transition: all 0.25s;
+    margin-right: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .btn:hover {
+    background: var(--accent);
+  }
+
+  .btn-outline {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: transparent;
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 400;
+    transition: all 0.25s;
+    margin-bottom: 0.75rem;
+  }
+
+  .btn-outline:hover {
+    background: var(--ink);
+    color: var(--warm-white);
+  }
+
+  /* DIVIDER */
+  .divider {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* SECTION: WHY */
+  .why {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: start;
+    border-top: 1px solid var(--rule);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.3s forwards;
+  }
+
+  .why-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    padding-top: 0.35rem;
+  }
+
+  .why-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--ink);
+  }
+
+  .why-text p + p { margin-top: 0.5rem; }
+
+  /* SECTION: 121 CTA */
+  .cta-121 {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    border-top: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: start;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.4s forwards;
+  }
+
+  .cta-121-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    padding-top: 0.35rem;
+  }
+
+  .cta-121-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: var(--ink);
+  }
+
+  .cta-121-content p {
+    font-size: 1rem;
+    color: var(--mid);
+    line-height: 1.75;
+    margin-bottom: 2rem;
+    max-width: 480px;
+  }
+
+  /* SECTION: THREE PATHWAYS */
+  .pathways {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    border-top: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+  }
+
+  .pathway {
+    padding: 2.5rem 2rem 3rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pathway::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+
+  .pathway-dark { background: var(--ink); color: var(--warm-white); }
+  .pathway-dark::before { background: var(--accent); }
+  .pathway-mid { background: var(--paper); color: var(--ink); }
+  .pathway-mid::before { background: var(--mid); }
+  .pathway-light { background: var(--warm-white); color: var(--ink); border: 1px solid var(--rule); }
+  .pathway-light::before { background: var(--rule); }
+
+  .pathway-tag { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; display: block; margin-bottom: 1.25rem; }
+  .pathway-dark .pathway-tag { color: var(--rule); }
+  .pathway-mid .pathway-tag { color: var(--accent); }
+  .pathway-light .pathway-tag { color: var(--mid); }
+
+  .pathway h2 { font-family: "Cormorant Garamond", serif; font-size: 1.9rem; font-weight: 400; line-height: 1.1; margin-bottom: 1rem; }
+  .pathway h2 em { font-style: italic; }
+  .pathway-dark h2 { color: var(--warm-white); }
+  .pathway-dark h2 em { color: var(--rule); }
+  .pathway-mid h2 { color: var(--ink); }
+  .pathway-mid h2 em { color: var(--accent); }
+  .pathway-light h2 { color: var(--ink); }
+  .pathway-light h2 em { color: var(--mid); }
+
+  .pathway p { font-size: 0.9rem; line-height: 1.7; margin-bottom: 2rem; flex-grow: 1; }
+  .pathway-dark p { color: var(--rule); }
+  .pathway-mid p { color: var(--mid); }
+  .pathway-light p { color: var(--mid); }
+
+  .coming-soon {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    border-top: 1px solid var(--rule);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+  }
+
+  .coming-soon-inner {
+    background: var(--paper);
+    padding: 3rem 3rem 3.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .coming-soon-inner::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent);
+  }
+
+  .coming-soon-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+
+  .coming-soon-inner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+    color: var(--ink);
+  }
+
+  .coming-soon-inner h2 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .coming-soon-inner p {
+    font-size: 1rem;
+    color: var(--mid);
+    line-height: 1.75;
+    max-width: 520px;
+    margin-bottom: 2rem;
+  }
+
+  .coming-soon-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--mid);
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* SECTION: COMING SOON — Supper Club */
+  /* Placeholder block — ready for your collaborator to link out to */
+  .supper-club {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    border-top: 1px solid var(--rule);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.6s forwards;
+  }
+
+  .supper-club-inner {
+    background: var(--ink);
+    color: var(--warm-white);
+    padding: 3rem 3rem 3.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .supper-club-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rule);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+
+  .btn-light {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: transparent;
+    border: 1px solid var(--warm-white);
+    color: var(--warm-white);
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 400;
+    transition: all 0.25s;
+  }
+
+  .btn-light:hover {
+    background: var(--warm-white);
+    color: var(--ink);
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 2rem;
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  footer p {
+    font-size: 0.75rem;
+    color: var(--mid);
+    letter-spacing: 0.04em;
+  }
+
+  footer a {
+    color: var(--mid);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    transition: color 0.2s;
+  }
+
+  footer a:hover { color: var(--accent); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    header { padding: 2rem 1.5rem; flex-direction: column; gap: 1rem; }
+    nav a:first-child { margin-left: 0; }
+    .hero { padding: 3rem 1.5rem 2.5rem; grid-template-columns: 1fr; }
+    .hero-photo { max-width: 200px; aspect-ratio: 1/1; object-position: center 20%; margin-bottom: 1rem; order: -1; }
+    .why, .cta-121 { grid-template-columns: 1fr; gap: 1rem; padding: 3rem 1.5rem; }
+    .coming-soon, .supper-club { padding: 3rem 1.5rem; }
+    .coming-soon-inner, .supper-club-inner { padding: 2rem 1.5rem 2.5rem; }
+    .pathways { grid-template-columns: 1fr; padding: 3rem 1.5rem; }
+    footer { padding: 2rem 1.5rem; flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="wordmark">Negotiate <span>Like a Woman</span></a>
+  <nav>
+    <a href="https://lucywatsonwrites.substack.com" target="_blank">The Negotiation Gap</a>
+    <a href="https://121.negotiationwhisperer.co" target="_blank">1:1 Support</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="hero-eyebrow">Heard me on Empathy at the Table?</p>
+    <h1>For women who are done<br>being <em>underpriced.</em></h1>
+    <p class="hero-name">Lucy Watson · Negotiation Strategist</p>
+    <p class="hero-sub">Join The Negotiation Gap on Substack — in-depth negotiation insights, and updates on upcoming events, webinars, and group programmes.</p>
+    <a href="https://lucywatsonwrites.substack.com" class="btn" target="_blank">Join the Substack</a>
+  </div>
+  <img src="lucy-watson.jpg" alt="Lucy Watson, Negotiation Strategist" class="hero-photo">
+</section>
+
+<div class="divider"></div>
+
+<section class="why">
+  <p class="why-label">Why this exists</p>
+  <div class="why-text">
+    <p>Most negotiation advice wasn't built with women in mind.</p>
+    <p>The risks are different. The backlash is real.</p>
+    <p>So the strategy has to be different.</p>
+    <p>This is where we do that work.</p>
+  </div>
+</section>
+
+<section class="cta-121">
+  <p class="cta-121-label">Now open</p>
+  <div class="cta-121-content">
+    <h2>Closing the Gap</h2>
+    <p>A 12-month, small group programme for women who want to change the way they negotiate the decisions shaping their careers. No more than eight women per cohort.</p>
+    <a href="https://www.negotiatelikeawoman.co/closing-the-gap/" class="btn" target="_blank">Explore the programme →</a>
+  </div>
+</section>
+
+<section class="pathways">
+
+  <div class="pathway pathway-dark">
+    <span class="pathway-tag">1:1 Support</span>
+    <h2>121 Negotiation<br><em>Support</em></h2>
+    <p>Expert one-to-one support for high-stakes or time-sensitive situations. Fixed fee or results-based.</p>
+    <a href="https://121.negotiationwhisperer.co" class="btn-light" target="_blank">Explore 1:1 support</a>
+  </div>
+
+  <div class="pathway pathway-mid">
+    <span class="pathway-tag">Events &amp; Workshops</span>
+    <h2>Stay in<br><em>the loop</em></h2>
+    <p>Virtual sessions, workshops, and in-person events — including the Negotiation Supper Club in London.</p>
+    <a href="https://tally.so/r/lb4akk" class="btn" target="_blank">Sign up for events</a>
+  </div>
+
+  <div class="pathway pathway-light">
+    <span class="pathway-tag">Free</span>
+    <h2>The Negotiation<br><em>Gap</em></h2>
+    <p>In-depth negotiation insights for women, every week. The place where the ideas behind the work get explored properly.</p>
+    <a href="https://lucywatsonwrites.substack.com" class="btn-outline" target="_blank">Join the Substack</a>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Lucy Watson · Negotiation Whisperer Ltd · Company No. 16808191</p>
+  <div>
+    <a href="https://lucywatsonwrites.substack.com" target="_blank">The Negotiation Gap</a>
+    &nbsp;·&nbsp;
+    <a href="https://121.negotiationwhisperer.co" target="_blank">121 Support</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.negotiatelikeawoman.co/terms/" target="_blank">Terms &amp; Conditions</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.negotiationwhisperer.co/privacy_policy" target="_blank">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>

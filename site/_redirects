@@ -1,0 +1,11 @@
+# Negotiation Whisperer — redirect rules (Cloudflare Pages)
+#
+# On Cloudflare Pages a rule here fires even when a real file exists at
+# that path (Netlify was the opposite), so never add a catch-all "/*" rule:
+# it would take over the home page, /podcast and the privacy notice.
+#
+# /school is the systeme.io course area — the masterclass videos cohort 1
+# kept access to. Remove these two lines once nobody needs it.
+
+/school     https://thenegotiationwhisperer.systeme.io/school          301
+/school/*   https://thenegotiationwhisperer.systeme.io/school/:splat   301

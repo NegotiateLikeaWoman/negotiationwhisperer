@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  The one page every podcast and talk points to: negotiationwhisperer.co/podcast
+  Hosts say this address out loud, so it must never move.
+
+  The old per-podcast pages (empathyatthetable., womenwholeadandsell.) now
+  redirect here with utm_source set to the show, so GA can tell the shows
+  apart. Those redirects are Cloudflare Redirect Rules on the
+  negotiationwhisperer.co zone, not entries in _redirects. See README.md.
+
+  Speaking calls use their own booking page, separate from the 1:1
+  discovery-call page on 121.negotiationwhisperer.co.
+-->
+<title>Heard me on a podcast? — Lucy Watson, Negotiation Whisperer</title>
+<meta name="description" content="Lucy Watson is a negotiation strategist. Book her to speak, get help with a negotiation of your own, or read her writing on negotiation.">
+<link rel="canonical" href="https://www.negotiationwhisperer.co/podcast">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:site_name" content="Negotiation Whisperer">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.negotiationwhisperer.co/podcast">
+<meta property="og:title" content="Heard me on a podcast? — Lucy Watson">
+<meta property="og:description" content="Book Lucy to speak, get help with a negotiation of your own, or read her writing on negotiation.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Heard me on a podcast? — Lucy Watson">
+<meta name="twitter:description" content="Book Lucy to speak, get help with a negotiation of your own, or read her writing on negotiation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Same variables, type and widths as the home page. */
+  :root{
+    --parchment:#f5f0e8;
+    --ink:#1c1a17;
+    --ink-soft:#4a4640;
+    --crimson:#c4392a;
+    --crimson-deep:#8b1a1a;
+    --rule:#d9d0c2;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--parchment);
+    color:var(--ink);
+    font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+  }
+  a{color:var(--crimson-deep);text-decoration:none;border-bottom:1px solid rgba(139,26,26,.3);transition:border-color .15s ease,color .15s ease}
+  a:hover{color:var(--crimson);border-bottom-color:var(--crimson)}
+
+  .wrap{width:100%;max-width:640px;margin:0 auto;padding:0 28px}
+
+  header{padding:56px 0 0}
+  .wordmark{
+    font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--ink-soft);border-bottom:0;
+  }
+  .wordmark:hover{color:var(--ink)}
+
+  main{flex:1 0 auto;padding:0 0 88px}
+
+  .intro{display:flex;gap:28px;align-items:flex-end;margin:8vh 0 0}
+  .intro img{
+    width:118px;height:118px;border-radius:50%;object-fit:cover;object-position:center 18%;
+    flex-shrink:0;
+  }
+  .kicker{
+    font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--crimson);margin:0 0 12px;
+  }
+  h1{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-weight:500;
+    font-size:clamp(2.3rem,6vw,3.3rem);
+    line-height:1.06;
+    letter-spacing:-.01em;
+    margin:0;
+    text-wrap:balance;
+  }
+  .rule{width:64px;height:2px;background:var(--crimson);border:0;margin:34px 0 32px}
+  .lede{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:clamp(1.3rem,3.1vw,1.5rem);
+    line-height:1.45;color:var(--ink);margin:0 0 20px;max-width:34em;
+  }
+  p{margin:0 0 20px;max-width:34em;color:var(--ink-soft)}
+
+  section{border-top:1px solid var(--rule);padding:34px 0 8px;margin-top:40px}
+  h2{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-weight:500;font-size:1.75rem;line-height:1.2;margin:0 0 12px;color:var(--ink);
+  }
+  .btn{
+    display:inline-block;margin:6px 0 20px;padding:13px 24px;
+    background:var(--ink);color:var(--parchment);border:0;
+    font-size:14px;font-weight:500;letter-spacing:.04em;
+    transition:background .15s ease;
+  }
+  .btn:hover{background:var(--crimson-deep);color:var(--parchment)}
+
+  ul.paths{list-style:none;margin:4px 0 20px;padding:0}
+  ul.paths li{padding:14px 0;border-bottom:1px solid var(--rule)}
+  ul.paths li:last-child{border-bottom:0}
+  ul.paths a{font-weight:500;border-bottom:0;display:inline-flex;align-items:baseline;gap:.5em}
+  ul.paths a .arrow{color:var(--crimson);transition:transform .15s ease;display:inline-block}
+  ul.paths a:hover .arrow{transform:translateX(3px)}
+  ul.paths span.what{display:block;color:var(--ink-soft);font-size:15px;margin-top:2px}
+
+  footer{
+    flex-shrink:0;border-top:1px solid var(--rule);
+    padding:26px 0 40px;font-size:13px;line-height:1.6;color:var(--ink-soft);
+  }
+  footer p{margin:0 0 6px;max-width:52em;color:inherit}
+  footer a{font-size:13px}
+
+  @media (max-width:520px){
+    header{padding-top:36px}
+    .intro{flex-direction:column;align-items:flex-start;gap:20px;margin-top:6vh}
+    .intro img{width:96px;height:96px}
+  }
+</style>
+<script src="/assets/analytics.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="wordmark" href="/">Negotiation Whisperer</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="intro">
+      <img src="/assets/lucy-watson.jpg" alt="Lucy Watson">
+      <div>
+        <p class="kicker">Heard me on a podcast?</p>
+        <h1>Picking up where the conversation left off.</h1>
+      </div>
+    </div>
+    <hr class="rule">
+
+    <p class="lede">I&rsquo;m Lucy Watson, a negotiation strategist. I work on the negotiations that shape careers and businesses &mdash; including the ones that don&rsquo;t look like negotiations at all.</p>
+
+    <p>Before this: strategy roles at Barclays and Oliver Wyman, co-founder of an enterprise tech startup, and an INSEAD MBA.</p>
+
+    <section>
+      <h2>Book me to speak</h2>
+      <p>Talks, workshops, panels and podcasts &mdash; for companies, professional networks and women&rsquo;s communities. The quickest route is a short call: pick a time, tell me about your audience, and we&rsquo;ll work out what would be most useful to them.</p>
+      <a class="btn" href="https://calendar.app.google/Ehr7aCb1MnjQzVNe8">Book a call about speaking</a>
+    </section>
+
+    <section>
+      <h2>Working on a negotiation of your own?</h2>
+      <p>My work with senior women is delivered through Negotiate Like a Woman.</p>
+      <ul class="paths">
+        <li>
+          <a href="https://121.negotiationwhisperer.co">1:1 support <span class="arrow">&rarr;</span></a>
+          <span class="what">For a live, high-stakes negotiation &mdash; a pay conversation, an offer, a contract, an exit.</span>
+        </li>
+        <li>
+          <a href="https://negotiatelikeawoman.co/events/">Free webinars and events <span class="arrow">&rarr;</span></a>
+          <span class="what">The next session, and a list to hear about future ones.</span>
+        </li>
+        <li>
+          <a href="https://negotiatelikeawoman.co">Negotiate Like a Woman <span class="arrow">&rarr;</span></a>
+          <span class="what">Programmes and support for senior women.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Read</h2>
+      <p><a href="https://lucywatsonwrites.substack.com">The Negotiation Gap</a> is my free newsletter on Substack: longer pieces on how negotiation really works, and why the standard advice so often misfires.</p>
+    </section>
+
+    <section>
+      <h2>Anything else</h2>
+      <p>Email <a href="mailto:hello@negotiationwhisperer.co">hello@negotiationwhisperer.co</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Negotiate Like a Woman is a trading name of Negotiation Whisperer Ltd, registered in England and Wales, company no. 16808191.</p>
+    <p><a href="/privacy_policy">Privacy notice</a> &nbsp;&middot;&nbsp; <a href="#" onclick="cookiePrefs();return false">Cookie settings</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
