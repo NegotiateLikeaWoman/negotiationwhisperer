@@ -222,7 +222,7 @@
               <option value="+91">India +91</option>
               <option value="+27">South Africa +27</option>
               </select>
-              <input type="tel" id="nrcform-ph" name="SMS" autocomplete="tel-national" placeholder="7700 900000" required>
+              <input type="tel" id="nrcform-ph" name="SMS" autocomplete="tel-national" placeholder="7700 900000" pattern="[0-9 ()+\-]{6,20}" title="Your mobile number, digits only" required>
             </div>
             <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="hidden" name="locale" value="en">
