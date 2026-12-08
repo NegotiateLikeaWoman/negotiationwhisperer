@@ -116,6 +116,26 @@
   ul.paths a:hover .arrow{transform:translateX(3px)}
   ul.paths span.what{display:block;color:var(--ink-soft);font-size:15px;margin-top:2px}
 
+  ul.paths span.item{font-weight:500;color:var(--ink);display:block}
+  details.join{margin-top:12px}
+  details.join summary{
+    display:inline-block;cursor:pointer;list-style:none;padding:10px 18px;
+    background:var(--ink);color:var(--parchment);font-size:14px;font-weight:500;letter-spacing:.04em;
+  }
+  details.join summary::-webkit-details-marker{display:none}
+  details.join summary:hover{background:var(--crimson-deep)}
+  details.join[open] summary{display:none}
+  .joinform{max-width:360px;margin-top:4px}
+  .joinform label{display:block;font-size:13px;color:var(--ink-soft);margin:12px 0 4px}
+  .joinform input[type=text],.joinform input[type=email],.joinform input[type=tel]{
+    width:100%;padding:11px 12px;font:inherit;font-size:16px;border:1px solid var(--rule);background:#fff;color:var(--ink)
+  }
+  .joinform input:focus{outline:2px solid var(--crimson);outline-offset:-2px}
+  .joinform .consent{font-size:13px;line-height:1.5;margin:14px 0}
+  .joinform button{padding:11px 20px;border:0;background:var(--ink);color:var(--parchment);font:inherit;font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer}
+  .joinform button:hover{background:var(--crimson-deep)}
+  details.join .done{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.2rem;font-style:italic;color:var(--ink);margin-top:8px}
+
   footer{
     flex-shrink:0;border-top:1px solid var(--rule);
     padding:26px 0 40px;font-size:13px;line-height:1.6;color:var(--ink-soft);
@@ -162,11 +182,51 @@
 
     <section>
       <h2>Working on a negotiation of your own?</h2>
-      <p>My work with senior women is delivered through Negotiate Like a Woman.</p>
+      <p>My work with ambitious women is delivered through Negotiate Like a Woman.</p>
       <ul class="paths">
+        <li>
+          <span class="item">The Negotiation Readiness Challenge</span>
+          <span class="what">The week before a big conversation is too late to put your best foot forward. To secure the outcomes you deserve in 2027, you need a strategic foundation. Build it this New Year: 15 minutes a day for five days, on WhatsApp. Free.</span>
+        <details class="join">
+          <summary>Join the list</summary>
+          <form id="nrcform" class="joinform" method="POST" target="brevo_sink" action="https://fc846cc2.sibforms.com/serve/MUIFAMdewm0cc3_0reA8JoBs0n0c6DiOW7PWu2Z2ST9qmMauI48fxASbiSjx63435FOlLNJtEf6oOhxBoRQOeDkiGGDdFGTocpbnplgEblpXpo7A87SbcZzcOB-IOZglt8hh44NJ52tIJn-TMV07O7C3XUt3Eo499tjs-SzZkwb39ii51bXZg1IkmM5obBkIl2nWU8P8XsQIat_G_Q==">
+            <label for="nrcform-fn">First name</label>
+            <input type="text" id="nrcform-fn" name="FIRSTNAME" maxlength="200" autocomplete="given-name" required>
+            <label for="nrcform-em">Email</label>
+            <input type="email" id="nrcform-em" name="EMAIL" autocomplete="email" required>
+            <label for="nrcform-ph">Mobile (for WhatsApp)</label>
+            <input type="tel" id="nrcform-ph" name="WHATSAPP" autocomplete="tel" placeholder="+44 7700 900000" required>
+            <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="locale" value="en">
+            <input type="hidden" name="html_type" value="simple">
+            <p class="consent">I&rsquo;ll use your number only for the challenge on WhatsApp. Your email gets challenge news, plus occasional news of my events and services. Unsubscribe any time. <a href="/privacy_policy">Privacy notice</a>.</p>
+            <button type="submit">Join the list</button>
+          </form>
+          <p class="done" hidden>You&rsquo;re on the list. Check your inbox &mdash; you&rsquo;ll hear more in January.</p>
+        </details>
+        </li>
         <li>
           <a href="/121/">1:1 support <span class="arrow">&rarr;</span></a>
           <span class="what">For a live, high-stakes negotiation &mdash; a pay conversation, an offer, a contract, an exit.</span>
+        </li>
+        <li>
+          <span class="item">Closing the Gap</span>
+          <span class="what">A 12-month programme for no more than eight women who want to change the way they negotiate the decisions shaping their careers. Join the waitlist to hear when the next cohort opens.</span>
+        <details class="join">
+          <summary>Join the list</summary>
+          <form id="ctgform" class="joinform" method="POST" target="brevo_sink" action="https://fc846cc2.sibforms.com/serve/MUIFABzHvWX7wk3CIQiC-LZCgDFLG9CbyHxs5K6eYnfxTrZpHc-tTIvwTfsZyZpBJvn3-Xb7rKYjT-AskcMS9hbOs4TDrRyXZa4W3sc2_y26SxI8URNtWDTQbPwmc2c9fUmSBIYbzY_OMxWYFNBUOGEvN3Zsuc_vODHnkwczjr4ydO-Q5kLPAwsB3xu6GBfS3IrjMrMYF9hxVysizw==">
+            <label for="ctgform-fn">First name</label>
+            <input type="text" id="ctgform-fn" name="FIRSTNAME" maxlength="200" autocomplete="given-name" required>
+            <label for="ctgform-em">Email</label>
+            <input type="email" id="ctgform-em" name="EMAIL" autocomplete="email" required>
+            <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="locale" value="en">
+            <input type="hidden" name="html_type" value="simple">
+            <p class="consent">Updates on Closing the Gap, plus occasional news of my events and services. Unsubscribe any time. <a href="/privacy_policy">Privacy notice</a>.</p>
+            <button type="submit">Join the list</button>
+          </form>
+          <p class="done" hidden>Thank you &mdash; you&rsquo;re on the waitlist. I&rsquo;ll be in touch when the next cohort opens.</p>
+        </details>
         </li>
         <li>
           <a href="https://negotiatelikeawoman.co/events/">Free webinars and events <span class="arrow">&rarr;</span></a>
@@ -174,7 +234,7 @@
         </li>
         <li>
           <a href="https://negotiatelikeawoman.co">Negotiate Like a Woman <span class="arrow">&rarr;</span></a>
-          <span class="what">Programmes and support for senior women.</span>
+          <span class="what">Programmes and support for ambitious women.</span>
         </li>
       </ul>
     </section>
@@ -197,6 +257,26 @@
     <p><a href="/privacy_policy">Privacy notice</a> &nbsp;&middot;&nbsp; <a href="#" onclick="cookiePrefs();return false">Cookie settings</a></p>
   </div>
 </footer>
+
+<iframe name="brevo_sink" style="display:none" title="form target"></iframe>
+<script>
+/* Each "Join the list" form posts into the hidden iframe, so the visitor
+   stays on the page; we then swap the form for its thank-you line.
+   The forms post to Brevo forms "Negotiation Readiness Challenge waitlist"
+   and "Closing the Gap waitlist" (each adds to its own list plus Main list
+   and All contacts). */
+(function(){
+  document.querySelectorAll('form.joinform').forEach(function(f){
+    f.addEventListener('submit', function(){
+      setTimeout(function(){
+        f.hidden = true; f.style.display='none';
+        f.parentNode.querySelector('.done').hidden = false;
+        if (typeof gtag === 'function') gtag('event', f.id === 'nrcform' ? 'readiness_challenge_waitlist' : 'ctg_waitlist_signup');
+      }, 250);
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
