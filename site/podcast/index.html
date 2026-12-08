@@ -130,6 +130,8 @@
   .joinform input[type=text],.joinform input[type=email],.joinform input[type=tel]{
     width:100%;padding:11px 12px;font:inherit;font-size:16px;border:1px solid var(--rule);background:#fff;color:var(--ink)
   }
+  .joinform .phone{display:flex;gap:6px}
+  .joinform .phone select{flex:0 0 auto;padding:11px 6px;font:inherit;font-size:15px;border:1px solid var(--rule);background:#fff;color:var(--ink)}
   .joinform input:focus{outline:2px solid var(--crimson);outline-offset:-2px}
   .joinform .consent{font-size:13px;line-height:1.5;margin:14px 0}
   .joinform button{padding:11px 20px;border:0;background:var(--ink);color:var(--parchment);font:inherit;font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer}
@@ -195,7 +197,33 @@
             <label for="nrcform-em">Email</label>
             <input type="email" id="nrcform-em" name="EMAIL" autocomplete="email" required>
             <label for="nrcform-ph">Mobile (for WhatsApp)</label>
-            <input type="tel" id="nrcform-ph" name="WHATSAPP" autocomplete="tel" placeholder="+44 7700 900000" required>
+            <div class="phone">
+              <select name="SMS__COUNTRY_CODE" aria-label="Country code">
+              <option value="+44" selected>UK +44</option>
+              <option value="+353">Ireland +353</option>
+              <option value="+46">Sweden +46</option>
+              <option value="+47">Norway +47</option>
+              <option value="+45">Denmark +45</option>
+              <option value="+358">Finland +358</option>
+              <option value="+31">Netherlands +31</option>
+              <option value="+32">Belgium +32</option>
+              <option value="+49">Germany +49</option>
+              <option value="+33">France +33</option>
+              <option value="+41">Switzerland +41</option>
+              <option value="+34">Spain +34</option>
+              <option value="+39">Italy +39</option>
+              <option value="+351">Portugal +351</option>
+              <option value="+1">US / Canada +1</option>
+              <option value="+61">Australia +61</option>
+              <option value="+64">New Zealand +64</option>
+              <option value="+65">Singapore +65</option>
+              <option value="+852">Hong Kong +852</option>
+              <option value="+971">UAE +971</option>
+              <option value="+91">India +91</option>
+              <option value="+27">South Africa +27</option>
+              </select>
+              <input type="tel" id="nrcform-ph" name="SMS" autocomplete="tel-national" placeholder="7700 900000" required>
+            </div>
             <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="hidden" name="locale" value="en">
             <input type="hidden" name="html_type" value="simple">
@@ -268,6 +296,15 @@
 (function(){
   document.querySelectorAll('form.joinform').forEach(function(f){
     f.addEventListener('submit', function(){
+      /* Brevo's SMS field wants national digits only: strip spaces and
+         punctuation, a repeated country code, and a leading trunk 0. */
+      var ph = f.querySelector('input[name=SMS]');
+      if (ph) {
+        var cc = f.querySelector('select[name=SMS__COUNTRY_CODE]').value.slice(1);
+        var raw = ph.value.trim(), d = raw.replace(/\D/g,'');
+        if (/^(\+|00)/.test(raw)) { d = d.replace(/^00/,''); if (d.indexOf(cc) === 0) d = d.slice(cc.length); }
+        ph.value = d.replace(/^0+/,'');
+      }
       setTimeout(function(){
         f.hidden = true; f.style.display='none';
         f.parentNode.querySelector('.done').hidden = false;
