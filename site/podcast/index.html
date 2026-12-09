@@ -104,6 +104,7 @@
   .btn:hover{background:var(--crimson-deep);color:var(--parchment)}
 
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .grid:has(details[open]){align-items:start}
   .card{background:#fbf8f2;border:1px solid var(--rule);padding:28px 26px 26px;display:flex;flex-direction:column}
   .card.lead{border-top:3px solid var(--crimson)}
   .card .tag{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);margin:0 0 10px}
@@ -130,6 +131,9 @@
   .joinform .phone{display:flex;gap:6px}
   .joinform .phone select{flex:0 0 auto;padding:11px 6px;font:inherit;font-size:15px;border:1px solid var(--rule);background:#fff;color:var(--ink)}
   .joinform input:focus{outline:2px solid var(--crimson);outline-offset:-2px}
+  .joinform .choice{border:0;padding:0;margin:14px 0 0}
+  .joinform .choice legend{font-size:13px;color:var(--ink-soft);margin-bottom:6px;padding:0}
+  .joinform .choice label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink);margin:4px 0}
   .joinform .consent{font-size:13px;line-height:1.5;margin:14px 0}
   .joinform button{padding:11px 20px;border:0;background:var(--ink);color:var(--parchment);font:inherit;font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer}
   .joinform button:hover{background:var(--crimson-deep)}
@@ -265,8 +269,27 @@
 
       <div class="card">
         <h2>Free events</h2>
-        <p>Webinars and talks on negotiation. Sign up for the next one and hear about future dates.</p>
-        <div class="go"><a class="btn" href="https://negotiatelikeawoman.co/events/">See upcoming events</a></div>
+        <p>Free webinars and talks on negotiation. Join the list to hear when the next one is coming up.</p>
+          <details class="join">
+            <summary>Keep me posted</summary>
+            <form id="evform" class="joinform" method="POST" target="brevo_sink" action="https://fc846cc2.sibforms.com/serve/MUIFAAZyKIk0VG_bjmZ-kR0NK9rIecUvGxU8M3U4MpA3hb5hFlyW_54wSxBu0Q28C263Wuf-J35INu9Vm9nlMDpVaCRnBRgOUOBiNX_X_4OUyDgbsK_QTHjXKoLBhnzi4pWtEkJEG_Z8CzHM3dTk7w0AYoFzaCE8VmQaFdGye-IfVi8-c_4lLg0FFj_OHYUKTN009NFQkDr7PoQ82w==">
+              <label for="evform-fn">First name</label>
+              <input type="text" id="evform-fn" name="FIRSTNAME" maxlength="200" autocomplete="given-name" required>
+              <label for="evform-em">Email</label>
+              <input type="email" id="evform-em" name="EMAIL" autocomplete="email" required>
+              <fieldset class="choice">
+                <legend>In-person events in London too, including the Negotiation Supper Club?</legend>
+                <label><input type="radio" name="LONDON_EVENTS" value="1" required> Yes, those too</label>
+                <label><input type="radio" name="LONDON_EVENTS" value="2"> No &mdash; I&rsquo;m not near London</label>
+              </fieldset>
+              <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <input type="hidden" name="locale" value="en">
+              <input type="hidden" name="html_type" value="simple">
+              <p class="consent">Forthcoming events and services. Unsubscribe any time. <a href="/privacy_policy">Privacy notice</a>.</p>
+              <button type="submit">Keep me posted</button>
+            </form>
+            <p class="done" hidden>Thank you &mdash; you&rsquo;re on the list. I&rsquo;ll let you know when the next one is coming up.</p>
+          </details>
       </div>
 
     </div>
@@ -290,7 +313,8 @@
    stays on the page; we then swap the form for its thank-you line.
    The forms post to Brevo forms "Negotiation Readiness Challenge waitlist"
    and "Closing the Gap waitlist" (each adds to its own list plus Main list
-   and All contacts). */
+   and All contacts), and the events form shared with negotiatelikeawoman.co/events
+   (Main list and Events & updates signups). */
 (function(){
   document.querySelectorAll('form.joinform').forEach(function(f){
     f.addEventListener('submit', function(){
@@ -306,7 +330,7 @@
       setTimeout(function(){
         f.hidden = true; f.style.display='none';
         f.parentNode.querySelector('.done').hidden = false;
-        if (typeof gtag === 'function') gtag('event', f.id === 'nrcform' ? 'readiness_challenge_waitlist' : 'ctg_waitlist_signup');
+        if (typeof gtag === 'function') gtag('event', {nrcform:'readiness_challenge_waitlist', ctgform:'ctg_waitlist_signup', evform:'events_signup'}[f.id]);
       }, 250);
     });
   });
