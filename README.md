@@ -11,7 +11,7 @@ site/                     negotiationwhisperer.co (and www.)
   podcast/index.html      /podcast, the one page every podcast and talk points to
   404.html                served for any address with no file behind it
   121/index.html          /121, the 1:1 support page (was 121.negotiationwhisperer.co)
-  _redirects              /school → systeme.io course area
+  _redirects              /school → systeme.io course area; podcast shortcuts (/pickavee)
   assets/                 analytics.js (copy of the NLAW one), photo
 archive/                  the old per-podcast pages. NOT deployed; kept as a record.
 ```
@@ -44,7 +44,8 @@ so GA can tell the shows apart. Their old pages are in `archive/`.
 For a new podcast, don't make a page: give the host
 `negotiationwhisperer.co/podcast`. If you want to tell shows apart, give them
 `negotiationwhisperer.co/podcast?utm_source=<show-name>&utm_medium=podcast`
-for the show notes (lowercase, hyphens).
+for the show notes (lowercase, hyphens), or add a short address to
+`site/_redirects`, e.g. `/pickavee` → `/podcast/?utm_source=pickavee&utm_medium=podcast`.
 
 ## Things that differ from Netlify
 

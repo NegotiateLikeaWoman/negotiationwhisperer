@@ -9,3 +9,7 @@
 
 /school     https://thenegotiationwhisperer.systeme.io/school          301
 /school/*   https://thenegotiationwhisperer.systeme.io/school/:splat   301
+
+# Podcast shortcuts: an address a host can read out, sending listeners to
+# /podcast tagged with the show so analytics can tell shows apart.
+/pickavee   /podcast/?utm_source=pickavee&utm_medium=podcast   302
