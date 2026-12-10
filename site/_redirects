@@ -13,3 +13,4 @@
 # Podcast shortcuts: an address a host can read out, sending listeners to
 # /podcast tagged with the show so analytics can tell shows apart.
 /pickavee   /podcast/?utm_source=pickavee&utm_medium=podcast   302
+/phoenix    /podcast/?utm_source=phoenix&utm_medium=podcast    302
