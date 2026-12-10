@@ -249,22 +249,8 @@
 
       <div class="card">
         <h2>Closing the Gap</h2>
-        <p>A 12-month programme for no more than eight women. Join the waitlist to hear when the next cohort opens.</p>
-          <details class="join">
-            <summary>Join the waitlist</summary>
-            <form id="ctgform" class="joinform" method="POST" target="brevo_sink" action="https://fc846cc2.sibforms.com/serve/MUIFABzHvWX7wk3CIQiC-LZCgDFLG9CbyHxs5K6eYnfxTrZpHc-tTIvwTfsZyZpBJvn3-Xb7rKYjT-AskcMS9hbOs4TDrRyXZa4W3sc2_y26SxI8URNtWDTQbPwmc2c9fUmSBIYbzY_OMxWYFNBUOGEvN3Zsuc_vODHnkwczjr4ydO-Q5kLPAwsB3xu6GBfS3IrjMrMYF9hxVysizw==">
-              <label for="ctgform-fn">First name</label>
-              <input type="text" id="ctgform-fn" name="FIRSTNAME" maxlength="200" autocomplete="given-name" required>
-              <label for="ctgform-em">Email</label>
-              <input type="email" id="ctgform-em" name="EMAIL" autocomplete="email" required>
-              <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input type="hidden" name="locale" value="en">
-              <input type="hidden" name="html_type" value="simple">
-              <p class="consent">Updates on Closing the Gap, plus occasional news of my events and services. Unsubscribe any time. <a href="/privacy_policy">Privacy notice</a>.</p>
-              <button type="submit">Join the list</button>
-            </form>
-            <p class="done" hidden>Thank you &mdash; you&rsquo;re on the waitlist. I&rsquo;ll be in touch when the next cohort opens.</p>
-          </details>
+        <p>A 12-month programme for no more than eight women who want to change the way they negotiate the decisions shaping their careers.</p>
+        <div class="go"><a class="btn" href="https://negotiatelikeawoman.co/closing-the-gap/">Find out more</a></div>
       </div>
 
       <div class="card">
@@ -311,9 +297,8 @@
 <script>
 /* Each "Join the list" form posts into the hidden iframe, so the visitor
    stays on the page; we then swap the form for its thank-you line.
-   The forms post to Brevo forms "Negotiation Readiness Challenge waitlist"
-   and "Closing the Gap waitlist" (each adds to its own list plus Main list
-   and All contacts), and the events form shared with negotiatelikeawoman.co/events
+   The forms post to the Brevo form "Negotiation Readiness Challenge waitlist"
+   (adds to its own list plus Main list and All contacts), and the events form shared with negotiatelikeawoman.co/events
    (Main list and Events & updates signups). */
 (function(){
   document.querySelectorAll('form.joinform').forEach(function(f){
@@ -330,7 +315,7 @@
       setTimeout(function(){
         f.hidden = true; f.style.display='none';
         f.parentNode.querySelector('.done').hidden = false;
-        if (typeof gtag === 'function') gtag('event', {nrcform:'readiness_challenge_waitlist', ctgform:'ctg_waitlist_signup', evform:'events_signup'}[f.id]);
+        if (typeof gtag === 'function') gtag('event', {nrcform:'readiness_challenge_waitlist', evform:'events_signup'}[f.id]);
       }, 250);
     });
   });
