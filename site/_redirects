@@ -14,3 +14,7 @@
 # /podcast tagged with the show so analytics can tell shows apart.
 /pickavee   /podcast/?utm_source=pickavee&utm_medium=podcast   302
 /phoenix    /podcast/?utm_source=phoenix&utm_medium=podcast    302
+
+# General shortcut for talks and events (not just podcasts): an easy address to
+# say from a stage. Sends visitors to the same page as /podcast.
+/hello      /podcast/   302
