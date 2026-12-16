@@ -18,3 +18,7 @@
 # General shortcut for talks and events (not just podcasts): an easy address to
 # say from a stage. Sends visitors to the same page as /podcast.
 /hello      /podcast/   302
+
+# Profile links (link in bio). utm_medium=profile makes the page say
+# "Good to meet you" instead of "Heard me speak?".
+/substack   /podcast/?utm_source=substack&utm_medium=profile   302
