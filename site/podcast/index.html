@@ -107,6 +107,10 @@
   .grid:has(details[open]){align-items:start}
   .card{background:#fbf8f2;border:1px solid var(--rule);padding:28px 26px 26px;display:flex;flex-direction:column}
   .card.lead{border-top:3px solid var(--crimson)}
+  .card.lead{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+  .card.lead .lead-b{display:flex;flex-direction:column}
+  .card.lead .lead-b .tag:first-child{margin-top:0}
+  @media (max-width:860px){ .card.lead{grid-template-columns:1fr} }
   .card .tag{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);margin:0 0 10px}
   .card h2{font-size:1.6rem;margin:0 0 10px}
   .card p{font-size:15.5px;margin:0 0 18px}
@@ -191,22 +195,25 @@
     <div class="grid">
 
       <div class="card lead">
+        <div class="lead-a">
         <p class="tag">Free &middot; 25&ndash;29 January 2027</p>
         <h2>Your Next Move</h2>
         <p class="tag" style="margin-top:-4px">The 5-day challenge</p>
         <p><strong>Get yourself into the strongest possible position for your next move.</strong></p>
         <p>Whether you want more where you are or you&rsquo;re ready for somewhere new, the best outcomes are shaped long before the big conversation. Over five days, you&rsquo;ll do the groundwork most of us keep putting off.</p>
-        <p class="tag">What you&rsquo;ll get done</p>
-        <ul class="how">
-        <li><strong>Decide where you&rsquo;re aiming:</strong> and check it&rsquo;s realistic</li>
-          <li><strong>Build your Value Vault:</strong> the evidence of what you deliver, ready before you need it</li>
-          <li><strong>Map who decides:</strong> the people who influence decisions about you</li>
-          <li><strong>Start talking money:</strong> the conversations that tell you what roles like yours really pay</li>
-        </ul>
         <p class="tag">How it works</p>
         <ul class="how">
           <li>Monday to Thursday: a 5-minute video each morning on WhatsApp, plus one small task</li>
           <li>Friday 29 January, 12:00&ndash;12:45 (UK time): a live session with me to pull it all together, with time for your questions</li>
+        </ul>
+        </div>
+        <div class="lead-b">
+        <p class="tag">What you&rsquo;ll get done</p>
+        <ul class="how">
+          <li><strong>Decide where you&rsquo;re aiming:</strong> and check it&rsquo;s realistic</li>
+          <li><strong>Build your Value Vault:</strong> the evidence of what you deliver, ready before you need it</li>
+          <li><strong>Map who decides:</strong> the people who influence decisions about you</li>
+          <li><strong>Start talking money:</strong> the conversations that tell you what roles like yours really pay</li>
         </ul>
         <p>You&rsquo;ll finish the week with a clear plan for your next move. The challenge runs on WhatsApp, so you&rsquo;ll need it on your phone.</p>
           <details class="join">
@@ -252,6 +259,7 @@
             </form>
             <p class="done" hidden>You&rsquo;re in. Check your inbox for the details.</p>
           </details>
+        </div>
       </div>
 
       <div class="card">
