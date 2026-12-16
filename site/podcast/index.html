@@ -174,10 +174,10 @@
       <div>
         <p class="kicker" id="kicker">Heard me speak?</p>
         <script>
-        /* Visitors from a profile link (e.g. /substack) are tagged utm_medium=profile:
+        /* Profile links (e.g. /substack, served in place by _redirects):
            hide "Heard me speak?" for them, leaving just the main heading. */
         (function(){ try {
-          if (/[?&]utm_medium=profile(&|$)/.test(location.search))
+          if (/^\/substack\/?$/.test(location.pathname))
             document.getElementById('kicker').style.display = 'none';
         } catch(e){} })();
         </script>

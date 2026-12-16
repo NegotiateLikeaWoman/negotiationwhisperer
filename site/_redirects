@@ -19,6 +19,8 @@
 # say from a stage. Sends visitors to the same page as /podcast.
 /hello      /podcast/   302
 
-# Profile links (link in bio). utm_medium=profile hides the
-# "Heard me speak?" line, leaving just the main heading.
-/substack   /podcast/?utm_source=substack&utm_medium=profile   302
+# Profile links (link in bio). Served in place (200 rewrite), so the address
+# stays /substack and the page hides the "Heard me speak?" line for it.
+# (A query string on /podcast is currently stripped by a 307 before the page
+# loads, so the page can't rely on utm_ parameters to tell visitors apart.)
+/substack   /podcast/   200
