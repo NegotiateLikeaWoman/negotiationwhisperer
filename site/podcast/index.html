@@ -175,10 +175,10 @@
         <p class="kicker" id="kicker">Heard me speak?</p>
         <script>
         /* Visitors from a profile link (e.g. /substack) are tagged utm_medium=profile:
-           greet them generically instead of assuming they heard a talk. */
+           hide "Heard me speak?" for them, leaving just the main heading. */
         (function(){ try {
           if (/[?&]utm_medium=profile(&|$)/.test(location.search))
-            document.getElementById('kicker').textContent = 'Good to meet you';
+            document.getElementById('kicker').style.display = 'none';
         } catch(e){} })();
         </script>
         <h1>Picking up where the conversation left off.</h1>
